@@ -96,7 +96,7 @@ function Wordmark() {
       <span className="flex size-7 items-center justify-center rounded-lg bg-[#FFB547] text-[#1A1203]">
         <BookOpen className="size-4" aria-hidden="true" />
       </span>
-      Study Online
+      Study Group
     </Link>
   );
 }
@@ -486,7 +486,7 @@ export default function Home() {
         <div
           className={`${wrap} flex flex-wrap items-center justify-between gap-3 py-6 text-sm text-[#9AA3B8]`}
         >
-          <span>Study Online</span>
+          <span>Study Group</span>
           <span>Built by a student, for students</span>
         </div>
       </footer>
